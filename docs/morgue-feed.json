@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-11-25T22:22:30.807382+00:00",
+ "generated_at_utc": "2026-11-26T23:52:42.821628+00:00",
  "as_of_session": "2026-11-25",
  "clocks": {
   "event_time": {
@@ -7,7 +7,7 @@
    "missing_reason": "the feed aggregates a session's cards; its event time is the session date in as_of_session, not a recorded instant"
   },
   "publication_time": {
-   "value": "2026-11-25T22:22:30.807382+00:00",
+   "value": "2026-11-26T23:52:42.821628+00:00",
    "missing_reason": null
   },
   "first_available_time": {
@@ -15,7 +15,7 @@
    "missing_reason": "first availability is modelled per lane (SEC filing acceptance, SqueezeMetrics VISIBLE_AT), not at the aggregate feed level"
   },
   "ingestion_time": {
-   "value": "2026-11-25T22:22:30.807382+00:00",
+   "value": "2026-11-26T23:52:42.821628+00:00",
    "missing_reason": null
   },
   "decision_as_of": {
@@ -25,31 +25,31 @@
  },
  "source_artifacts": {
   "map_card.json": {
-   "sha256": "f2ab3b4f5ec9551e1b4883c30550dae9ce1bd87ef86c457c8fd9d4e60343b9d8",
+   "sha256": "b0bd7f91137011625d0c8c3ccec5e9bb4c57d226dbaf96164355f10d323fc486",
    "missing_reason": null
   },
   "tape_card.json": {
-   "sha256": "8a0bfdcec19d04676c7299aea5f50ef093d21d38f946f9d9d46a6911bbffac1b",
+   "sha256": "9372ce7f3930ae0c2eca34c5ddec5dd85965e7430e52b2396192a35a4ecace03",
    "missing_reason": null
   },
   "board_card.json": {
-   "sha256": "f18ca54d445ac0bca079d6fbd742147660aea9de6b587bca55a3301049b6bc7d",
+   "sha256": "f760d801d7e401828872f03561b2275252afc505fdd56cb86000a9c9abb10674",
    "missing_reason": null
   },
   "scorecard.json": {
-   "sha256": "c501a8d8b7896d1c4663f4de96387d3fa25c02e5a4c4e431320621f398c335c9",
+   "sha256": "e801f1fcfbd364a98845ba1b6cea6d1f4cdd7bcbbbaf71e7f6dbc63686c6d7e3",
    "missing_reason": null
   },
   "studies_card.json": {
-   "sha256": "2fcfc3b2c4ab24171ecea97294a29adac8de6dc784b4e47c365b8e17124189cf",
+   "sha256": "d34e2e8c378180f097e2ee670275c87fb1a549464c611855309527d51d01ffb2",
    "missing_reason": null
   },
   "ext_card.json": {
-   "sha256": "dd569f72211a52be526bdb634c4b0e85e0f629335f06e182f23912d0b8ec69c4",
+   "sha256": "4900d6b35ea046dc06fd202fad89352e572716da393b3a3a2cd61fef22f12e2d",
    "missing_reason": null
   },
   "board_full.json": {
-   "sha256": "09644025791cceb5ab859595312d157223219f4e2f36f79ec8d7c5adc163e2e2",
+   "sha256": "7df6ddad1cd27353f0da11ffd2e975a4c314d2ecf8b79d586475982777347ca3",
    "missing_reason": null
   }
  },
@@ -61,24 +61,24 @@
   {
    "symbol": "SPY",
    "spot": 716.67,
-   "net_gex_b": -9.05,
+   "net_gex_b": -8.74,
    "call_wall": 750.0,
    "put_wall": 700.0,
-   "flip": 739.9,
-   "dix": 0.519,
-   "dix_date": "2026-11-25",
+   "flip": 736.4,
+   "dix": 0.434,
+   "dix_date": "2026-11-23",
    "dix_index": {
     "construction": "constituent-weighted DIX (vendor definition A104: dollar-weighted average of constituent dark-pool short-sale ratios)",
     "not_the_same_as": "per-ETF DIX ratio (the ETF's own FNQC short/total ratio) \u2014 a different construction; the two are never substituted for each other",
     "date": "2026-11-25",
     "state": "graded",
-    "value": 0.4189432004084572,
+    "value": 0.41906865153578293,
     "constituents_used": 500,
     "constituents_total": 503,
     "coverage": 0.9940357852882704,
     "weight_source": "session dollar volume (close x volume, Alpaca SIP) \u2014 OURS declared weight"
    },
-   "coverage": "7092/8559",
+   "coverage": "7315/8533",
    "venue": null,
    "venue_reason": "the morgue's sources (Alpaca chain/OI reads and the FINRA FNQC file) do not record an execution venue per observation, so no venue is claimed",
    "units": {
@@ -101,7 +101,7 @@
      "missing_reason": "the row's event time is its session (dix_date / as_of_session), a date, not a recorded instant"
     },
     "publication_time": {
-     "value": "2026-11-25T22:22:30.807382+00:00",
+     "value": "2026-11-26T23:52:42.821628+00:00",
      "missing_reason": null
     },
     "first_available_time": {
@@ -109,7 +109,7 @@
      "missing_reason": "first availability is modelled per lane (SEC filing acceptance, SqueezeMetrics VISIBLE_AT), not at the aggregate feed level"
     },
     "ingestion_time": {
-     "value": "2026-11-25T22:22:30.807382+00:00",
+     "value": "2026-11-26T23:52:42.821628+00:00",
      "missing_reason": null
     },
     "decision_as_of": {
@@ -121,14 +121,14 @@
   {
    "symbol": "QQQ",
    "spot": 633.92,
-   "net_gex_b": -4.17,
+   "net_gex_b": -3.18,
    "call_wall": 680.0,
    "put_wall": 650.0,
-   "flip": 661.0,
-   "dix": 0.454,
-   "dix_date": "2026-11-25",
+   "flip": 655.5,
+   "dix": 0.451,
+   "dix_date": "2026-11-23",
    "dix_index": null,
-   "coverage": "6067/7372",
+   "coverage": "6313/7340",
    "venue": null,
    "venue_reason": "the morgue's sources (Alpaca chain/OI reads and the FINRA FNQC file) do not record an execution venue per observation, so no venue is claimed",
    "units": {
@@ -151,7 +151,7 @@
      "missing_reason": "the row's event time is its session (dix_date / as_of_session), a date, not a recorded instant"
     },
     "publication_time": {
-     "value": "2026-11-25T22:22:30.807382+00:00",
+     "value": "2026-11-26T23:52:42.821628+00:00",
      "missing_reason": null
     },
     "first_available_time": {
@@ -159,7 +159,7 @@
      "missing_reason": "first availability is modelled per lane (SEC filing acceptance, SqueezeMetrics VISIBLE_AT), not at the aggregate feed level"
     },
     "ingestion_time": {
-     "value": "2026-11-25T22:22:30.807382+00:00",
+     "value": "2026-11-26T23:52:42.821628+00:00",
      "missing_reason": null
     },
     "decision_as_of": {
@@ -174,11 +174,11 @@
    "net_gex_b": -2.88,
    "call_wall": 270.0,
    "put_wall": 270.0,
-   "flip": 291.6,
-   "dix": 0.685,
-   "dix_date": "2026-11-25",
+   "flip": 291.5,
+   "dix": 0.599,
+   "dix_date": "2026-11-23",
    "dix_index": null,
-   "coverage": "2412/3002",
+   "coverage": "2491/2986",
    "venue": null,
    "venue_reason": "the morgue's sources (Alpaca chain/OI reads and the FINRA FNQC file) do not record an execution venue per observation, so no venue is claimed",
    "units": {
@@ -201,7 +201,7 @@
      "missing_reason": "the row's event time is its session (dix_date / as_of_session), a date, not a recorded instant"
     },
     "publication_time": {
-     "value": "2026-11-25T22:22:30.807382+00:00",
+     "value": "2026-11-26T23:52:42.821628+00:00",
      "missing_reason": null
     },
     "first_available_time": {
@@ -209,7 +209,7 @@
      "missing_reason": "first availability is modelled per lane (SEC filing acceptance, SqueezeMetrics VISIBLE_AT), not at the aggregate feed level"
     },
     "ingestion_time": {
-     "value": "2026-11-25T22:22:30.807382+00:00",
+     "value": "2026-11-26T23:52:42.821628+00:00",
      "missing_reason": null
     },
     "decision_as_of": {
@@ -222,164 +222,98 @@
  "tape": [
   {
    "symbol": "SPY",
-   "prints": 564527,
-   "total_premium_m": 2239.4,
-   "net_premium_m": -1034.2,
-   "golden_sweeps": 1,
-   "high_heat": 702,
-   "mean_heat": 4.83,
-   "top_alerts": [
-    {
-     "contract": "SPY261211P00700000",
-     "premium": 76184000.0,
-     "heat": 17.5,
-     "sentiment": "bearish",
-     "golden": false
-    },
-    {
-     "contract": "SPY261207P00700000",
-     "premium": 65059000.0,
-     "heat": 17.5,
-     "sentiment": "bearish",
-     "golden": false
-    },
-    {
-     "contract": "SPY261211P00685000",
-     "premium": 54201000.0,
-     "heat": 18.5,
-     "sentiment": "bearish",
-     "golden": false
-    }
-   ]
+   "prints": 0,
+   "total_premium_m": 0.0,
+   "net_premium_m": 0.0,
+   "golden_sweeps": 0,
+   "high_heat": 0,
+   "mean_heat": 0.0,
+   "top_alerts": []
   },
   {
    "symbol": "QQQ",
-   "prints": 562526,
-   "total_premium_m": 2912.3,
-   "net_premium_m": -1442.0,
+   "prints": 0,
+   "total_premium_m": 0.0,
+   "net_premium_m": 0.0,
    "golden_sweeps": 0,
-   "high_heat": 823,
-   "mean_heat": 4.95,
-   "top_alerts": [
-    {
-     "contract": "QQQ261204P00635000",
-     "premium": 31798908.0,
-     "heat": 15.0,
-     "sentiment": "bearish",
-     "golden": false
-    },
-    {
-     "contract": "QQQ261204P00635000",
-     "premium": 31523184.0,
-     "heat": 15.0,
-     "sentiment": "bearish",
-     "golden": false
-    },
-    {
-     "contract": "QQQ261130P00610000",
-     "premium": 26832000.0,
-     "heat": 17.5,
-     "sentiment": "bearish",
-     "golden": false
-    }
-   ]
+   "high_heat": 0,
+   "mean_heat": 0.0,
+   "top_alerts": []
   },
   {
    "symbol": "IWM",
-   "prints": 165975,
-   "total_premium_m": 216.8,
-   "net_premium_m": -85.8,
+   "prints": 0,
+   "total_premium_m": 0.0,
+   "net_premium_m": 0.0,
    "golden_sweeps": 0,
-   "high_heat": 66,
-   "mean_heat": 4.06,
-   "top_alerts": [
-    {
-     "contract": "IWM261218P00254000",
-     "premium": 8587643.0,
-     "heat": 17.5,
-     "sentiment": "bearish",
-     "golden": false
-    },
-    {
-     "contract": "IWM261218P00250000",
-     "premium": 6939343.0,
-     "heat": 16.5,
-     "sentiment": "bearish",
-     "golden": false
-    },
-    {
-     "contract": "IWM261218P00253000",
-     "premium": 6934685.0,
-     "heat": 16.5,
-     "sentiment": "bearish",
-     "golden": false
-    }
-   ]
+   "high_heat": 0,
+   "mean_heat": 0.0,
+   "top_alerts": []
   }
  ],
  "scorecard": {
   "board": {
    "published": {
-    "n_logged": 800,
+    "n_logged": 809,
     "horizons": {
-     "1d": "50% positive, average -0.19%, median +0.00% (n=654)",
-     "5d": "40% positive, average -1.52%, median -0.79% (n=550)",
-     "21d": "18% positive, average -10.21%, median -12.25% (n=38)"
+     "1d": "50% positive, average -0.18%, median +0.00% (n=675)",
+     "5d": "40% positive, average -1.46%, median -0.81% (n=581)",
+     "21d": "21% positive, average -9.12%, median -9.39% (n=57)"
     }
    },
    "qualified": {
-    "n_logged": 438,
+    "n_logged": 445,
     "horizons": {
-     "1d": "50% positive, average -0.04%, median +0.15% (n=385)",
-     "5d": "43% positive, average -1.19%, median -0.68% (n=329)",
-     "21d": "15% positive, average -10.75%, median -13.41% (n=20)"
+     "1d": "50% positive, average -0.04%, median +0.05% (n=399)",
+     "5d": "42% positive, average -1.19%, median -0.76% (n=344)",
+     "21d": "14% positive, average -10.78%, median -13.41% (n=28)"
     }
    }
   },
   "map": {
    "state": "graded",
-   "cards_graded": 66,
-   "call_wall_held_pct": 89,
-   "put_wall_held_pct": 56,
-   "flip_respected_pct": 98
+   "cards_graded": 69,
+   "call_wall_held_pct": 90,
+   "put_wall_held_pct": 54,
+   "flip_respected_pct": 99
   },
   "counters": {
-   "units_published": 2969,
-   "board_rows_logged": 800,
-   "map_cards_of_record": 69,
-   "units_graded": 720
+   "units_published": 2981,
+   "board_rows_logged": 809,
+   "map_cards_of_record": 72,
+   "units_graded": 744
   }
  },
  "studies": {
   "gap_fill": {
    "state": "graded",
    "n": 186,
-   "fills": 82,
-   "frequency": 0.44086021505376344,
+   "fills": 80,
+   "frequency": 0.43010752688172044,
    "fill_pct": 1.0,
    "partitions": {
     "by_band": {
      "1-2%": {
-      "n": 27,
-      "fills": 3,
-      "frequency": 0.1111111111111111
+      "n": 28,
+      "fills": 4,
+      "frequency": 0.14285714285714285
      },
      "<1%": {
-      "n": 155,
-      "fills": 79,
-      "frequency": 0.5096774193548387
+      "n": 152,
+      "fills": 76,
+      "frequency": 0.5
      },
      ">=2%": {
-      "n": 4,
+      "n": 6,
       "fills": 0,
       "frequency": 0.0
      }
     },
     "by_weekday": {
      "Fri": {
-      "n": 39,
-      "fills": 19,
-      "frequency": 0.48717948717948717
+      "n": 36,
+      "fills": 16,
+      "frequency": 0.4444444444444444
      },
      "Mon": {
       "n": 36,
@@ -397,9 +331,9 @@
       "frequency": 0.5128205128205128
      },
      "Wed": {
-      "n": 36,
-      "fills": 15,
-      "frequency": 0.4166666666666667
+      "n": 39,
+      "fills": 16,
+      "frequency": 0.41025641025641024
      }
     }
    }
@@ -409,11 +343,11 @@
     "state": "graded",
     "n": 186,
     "window_min": 5,
-    "break_one_side": 67,
-    "break_both": 119,
+    "break_one_side": 66,
+    "break_both": 120,
     "no_break": 0,
-    "break_one_side_rate": 0.3602150537634409,
-    "break_both_rate": 0.6397849462365591,
+    "break_one_side_rate": 0.3548387096774194,
+    "break_both_rate": 0.6451612903225806,
     "no_break_rate": 0.0,
     "extension_rates": {
      "0.5": 0.978494623655914,
@@ -426,16 +360,16 @@
     "state": "graded",
     "n": 186,
     "window_min": 15,
-    "break_one_side": 92,
-    "break_both": 94,
+    "break_one_side": 91,
+    "break_both": 95,
     "no_break": 0,
-    "break_one_side_rate": 0.4946236559139785,
-    "break_both_rate": 0.5053763440860215,
+    "break_one_side_rate": 0.489247311827957,
+    "break_both_rate": 0.510752688172043,
     "no_break_rate": 0.0,
     "extension_rates": {
      "0.5": 0.8924731182795699,
-     "1.0": 0.6720430107526881,
-     "1.5": 0.4731182795698925
+     "1.0": 0.6774193548387096,
+     "1.5": 0.478494623655914
     },
     "extension_n": 186
    },
@@ -443,16 +377,16 @@
     "state": "graded",
     "n": 186,
     "window_min": 30,
-    "break_one_side": 117,
-    "break_both": 67,
+    "break_one_side": 119,
+    "break_both": 65,
     "no_break": 2,
-    "break_one_side_rate": 0.6290322580645161,
-    "break_both_rate": 0.3602150537634409,
+    "break_one_side_rate": 0.6397849462365591,
+    "break_both_rate": 0.34946236559139787,
     "no_break_rate": 0.010752688172043012,
     "extension_rates": {
      "0.5": 0.7989130434782609,
-     "1.0": 0.5054347826086957,
-     "1.5": 0.32065217391304346
+     "1.0": 0.5108695652173914,
+     "1.5": 0.32608695652173914
     },
     "extension_n": 184
    },
@@ -460,16 +394,16 @@
     "state": "graded",
     "n": 186,
     "window_min": 60,
-    "break_one_side": 141,
-    "break_both": 32,
+    "break_one_side": 143,
+    "break_both": 30,
     "no_break": 13,
-    "break_one_side_rate": 0.7580645161290323,
-    "break_both_rate": 0.17204301075268819,
+    "break_one_side_rate": 0.7688172043010753,
+    "break_both_rate": 0.16129032258064516,
     "no_break_rate": 0.06989247311827956,
     "extension_rates": {
      "0.5": 0.5722543352601156,
-     "1.0": 0.2658959537572254,
-     "1.5": 0.15028901734104047
+     "1.0": 0.2832369942196532,
+     "1.5": 0.15606936416184972
     },
     "extension_n": 173
    }
@@ -492,16 +426,16 @@
   "state_vectors": {
    "state": "insufficient_history",
    "p_nn": null,
-   "history_sessions_accrued": 19,
+   "history_sessions_accrued": 20,
    "reason": "P_NN needs >=126 accrued state sessions with matured outcomes; none are imputed",
    "latest": {
-    "date": "2026-11-24",
+    "date": "2026-11-25",
     "vector": [
-     -0.06280405,
-     0.01913118,
+     -0.07129152,
+     0.01903505,
      null,
-     0.57893495,
-     0.01660524
+     0.56651636,
+     0.01782103
     ]
    },
    "source": "SPY daily closes (Alpaca SIP), the FINRA daily off-exchange file via the short-volume store, the morgue chain archive, and the VIX daily close (Yahoo)"
@@ -509,7 +443,7 @@
  },
  "squeeze": {
   "state": "no_data",
-  "as_of": "2026-11-25",
+  "as_of": "2026-11-26",
   "formula_version": "squeeze_v6",
   "lineage": {
    "method_ref": "Tapeboard Squeeze Score v6, published in full (squeeze.py)",
@@ -531,88 +465,88 @@
  },
  "wall_validation": {
   "state": "graded",
-  "cards_of_record": 69,
-  "cards_graded": 66,
+  "cards_of_record": 72,
+  "cards_graded": 69,
   "windows": {
    "20": {
     "state": "graded",
     "n": 20,
     "call_wall_held_rate": 1.0,
-    "put_wall_held_rate": 0.15,
+    "put_wall_held_rate": 0.1,
     "touched_and_held": 0,
     "touched_and_held_rate": 0.0,
-    "blown_through": 17,
-    "blown_through_rate": 0.85,
+    "blown_through": 18,
+    "blown_through_rate": 0.9,
     "flip_respected_rate": 0.95
    },
    "60": {
     "state": "graded",
     "n": 60,
-    "call_wall_held_rate": 0.9166666666666666,
-    "put_wall_held_rate": 0.5166666666666667,
+    "call_wall_held_rate": 0.95,
+    "put_wall_held_rate": 0.4666666666666667,
     "touched_and_held": 6,
     "touched_and_held_rate": 0.1,
-    "blown_through": 32,
-    "blown_through_rate": 0.5333333333333333,
+    "blown_through": 33,
+    "blown_through_rate": 0.55,
     "flip_respected_rate": 0.9833333333333333
    },
    "all": {
     "state": "graded",
-    "n": 66,
-    "call_wall_held_rate": 0.8939393939393939,
-    "put_wall_held_rate": 0.5606060606060606,
+    "n": 69,
+    "call_wall_held_rate": 0.8985507246376812,
+    "put_wall_held_rate": 0.5362318840579711,
     "touched_and_held": 6,
-    "touched_and_held_rate": 0.09090909090909091,
-    "blown_through": 34,
-    "blown_through_rate": 0.5151515151515151,
-    "flip_respected_rate": 0.9848484848484849
+    "touched_and_held_rate": 0.08695652173913043,
+    "blown_through": 37,
+    "blown_through_rate": 0.5362318840579711,
+    "flip_respected_rate": 0.9855072463768116
    }
   },
   "by_underlying": {
    "IWM": {
     "state": "graded",
-    "n": 22,
-    "call_wall_held_rate": 0.8636363636363636,
-    "put_wall_held_rate": 0.7272727272727273,
+    "n": 23,
+    "call_wall_held_rate": 0.8695652173913043,
+    "put_wall_held_rate": 0.6956521739130435,
     "touched_and_held": 2,
-    "touched_and_held_rate": 0.09090909090909091,
-    "blown_through": 9,
-    "blown_through_rate": 0.4090909090909091,
+    "touched_and_held_rate": 0.08695652173913043,
+    "blown_through": 10,
+    "blown_through_rate": 0.43478260869565216,
     "flip_respected_rate": 1.0
    },
    "QQQ": {
     "state": "graded",
-    "n": 22,
-    "call_wall_held_rate": 0.9545454545454546,
-    "put_wall_held_rate": 0.36363636363636365,
+    "n": 23,
+    "call_wall_held_rate": 0.9565217391304348,
+    "put_wall_held_rate": 0.34782608695652173,
     "touched_and_held": 2,
-    "touched_and_held_rate": 0.09090909090909091,
-    "blown_through": 15,
-    "blown_through_rate": 0.6818181818181818,
-    "flip_respected_rate": 0.9545454545454546
+    "touched_and_held_rate": 0.08695652173913043,
+    "blown_through": 16,
+    "blown_through_rate": 0.6956521739130435,
+    "flip_respected_rate": 0.9565217391304348
    },
    "SPY": {
     "state": "graded",
-    "n": 22,
-    "call_wall_held_rate": 0.8636363636363636,
-    "put_wall_held_rate": 0.5909090909090909,
+    "n": 23,
+    "call_wall_held_rate": 0.8695652173913043,
+    "put_wall_held_rate": 0.5652173913043478,
     "touched_and_held": 2,
-    "touched_and_held_rate": 0.09090909090909091,
-    "blown_through": 10,
-    "blown_through_rate": 0.45454545454545453,
+    "touched_and_held_rate": 0.08695652173913043,
+    "blown_through": 11,
+    "blown_through_rate": 0.4782608695652174,
     "flip_respected_rate": 1.0
    }
   },
   "by_regime": {
    "negative": {
     "state": "graded",
-    "n": 65,
-    "call_wall_held_rate": 0.8923076923076924,
-    "put_wall_held_rate": 0.5692307692307692,
+    "n": 68,
+    "call_wall_held_rate": 0.8970588235294118,
+    "put_wall_held_rate": 0.5441176470588235,
     "touched_and_held": 6,
-    "touched_and_held_rate": 0.09230769230769231,
-    "blown_through": 33,
-    "blown_through_rate": 0.5076923076923077,
+    "touched_and_held_rate": 0.08823529411764706,
+    "blown_through": 36,
+    "blown_through_rate": 0.5294117647058824,
     "flip_respected_rate": 1.0
    },
    "positive": {
@@ -629,9 +563,9 @@
   }
  },
  "flow": {
-  "for_session": "2026-11-25",
-  "as_of": "2026-11-25",
-  "built_at": "2026-11-25T17:22:29-05:00",
+  "for_session": "2026-11-26",
+  "as_of": "2026-11-26",
+  "built_at": "2026-11-26T18:52:40-05:00",
   "labels": [
    "net drift: each five-minute bucket stands alone (net single-leg premium and volume by direction), never a running total",
    "repeat sweeps: the same contract swept three or more times inside ten minutes; the tier names are by the run's own span",
@@ -648,8 +582,8 @@
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
      "weight": "volume",
-     "net_gex_b": 22.063,
-     "oi_net_gex_b": -8.74,
+     "net_gex_b": 24.64,
+     "oi_net_gex_b": -8.935,
      "call_wall": 720.0,
      "put_wall": 715.0,
      "contracts_used": 3725,
@@ -662,8 +596,8 @@
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
      "weight": "volume",
-     "net_gex_b": 13.377,
-     "oi_net_gex_b": -3.92,
+     "net_gex_b": 13.974,
+     "oi_net_gex_b": -4.13,
      "call_wall": 635.0,
      "put_wall": 630.0,
      "contracts_used": 3361,
@@ -676,8 +610,8 @@
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
      "weight": "volume",
-     "net_gex_b": -0.233,
-     "oi_net_gex_b": -2.602,
+     "net_gex_b": -0.133,
+     "oi_net_gex_b": -2.703,
      "call_wall": 269.0,
      "put_wall": 268.0,
      "contracts_used": 1250,
@@ -1345,7 +1279,7 @@
    "net_drift": {
     "SPY": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1353,7 +1287,7 @@
     },
     "QQQ": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1361,7 +1295,7 @@
     },
     "IWM": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1371,7 +1305,7 @@
    "repeat_sweeps": {
     "SPY": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1379,7 +1313,7 @@
     },
     "QQQ": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1387,7 +1321,7 @@
     },
     "IWM": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1397,7 +1331,7 @@
    "flow_ratio": {
     "SPY": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1405,7 +1339,7 @@
     },
     "QQQ": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1413,7 +1347,7 @@
     },
     "IWM": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1423,7 +1357,7 @@
    "hiro": {
     "SPY": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1431,7 +1365,7 @@
     },
     "QQQ": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1439,7 +1373,7 @@
     },
     "IWM": {
      "status": "no_data",
-     "as_of": "2026-11-25",
+     "as_of": "2026-11-26",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1448,19 +1382,19 @@
    },
    "premium_ratio": {
     "status": "no_data",
-    "as_of": "2026-11-25",
+    "as_of": "2026-11-26",
     "source": "Alpaca option trades and chain snapshots",
     "delay": "the session's prints to the run; open interest posts the next morning",
     "source_family_id": "alpaca-options",
     "reason": "no board or watching names to read"
    }
   },
-  "inputs_hash": "638a492de63dab4eff2aa6fe2d94a53129495ccc2e2ee63a0429103c78210862"
+  "inputs_hash": "995185695f8747538d4795b80b044d068b00aa54dd76bd44966916d8cab2ab6e"
  },
  "chain": {
-  "for_session": "2026-11-25",
-  "as_of": "2026-11-25",
-  "built_at": "2026-11-25T17:22:29-05:00",
+  "for_session": "2026-11-26",
+  "as_of": "2026-11-26",
+  "built_at": "2026-11-26T18:52:40-05:00",
   "cards": {
    "SPY": {
     "status": "ok",
@@ -1469,72 +1403,72 @@
     "delay": "prior-close open interest; snapshots at the run",
     "source_family_id": "alpaca-options",
     "spot": 718.1,
-    "dex_b": -79.629,
-    "dex_balance": 1.33,
-    "vex_b": 2.3236,
-    "charm_b_per_day": -0.0302,
+    "dex_b": -79.5707,
+    "dex_balance": 1.32,
+    "vex_b": 2.2008,
+    "charm_b_per_day": -0.1006,
     "max_pain": 728.0,
     "max_pain_expiry": "2026-11-25",
     "key_gamma_strike": 700.0,
     "anchor_strike": 700.0,
     "key_delta_strike": 700.0,
-    "g_coord": 0.3248,
-    "iv30": 0.2304,
-    "iv60": 0.2167,
-    "slope_30_60": -0.0137,
-    "rr25": -0.1091,
-    "strangle15": 0.0129,
-    "butterfly25": 0.0017,
+    "g_coord": 0.3212,
+    "iv30": 0.2296,
+    "iv60": 0.2164,
+    "slope_30_60": -0.0132,
+    "rr25": -0.1079,
+    "strangle15": 0.0122,
+    "butterfly25": 0.0012,
     "iv_rank": null,
     "iv_rank_n": 17,
     "atm_by_expiry": [
      {
       "days": 1,
-      "atm_iv": 0.2428
+      "atm_iv": 0.2381
      },
      {
-      "days": 2,
-      "atm_iv": 0.2335
-     },
-     {
-      "days": 5,
+      "days": 4,
       "atm_iv": 0.2211
      },
      {
-      "days": 6,
+      "days": 5,
       "atm_iv": 0.2378
      },
      {
-      "days": 7,
+      "days": 6,
       "atm_iv": 0.2436
      },
      {
-      "days": 8,
+      "days": 7,
       "atm_iv": 0.248
      },
      {
-      "days": 9,
+      "days": 8,
       "atm_iv": 0.259
      },
      {
-      "days": 12,
+      "days": 11,
       "atm_iv": 0.2379
      },
      {
-      "days": 16,
+      "days": 15,
       "atm_iv": 0.2492
      },
      {
-      "days": 23,
+      "days": 22,
       "atm_iv": 0.2429
      },
      {
-      "days": 29,
+      "days": 28,
       "atm_iv": 0.2312
      },
      {
-      "days": 36,
+      "days": 35,
       "atm_iv": 0.2258
+     },
+     {
+      "days": 50,
+      "atm_iv": 0.219
      }
     ],
     "label": "convention-signed: calls positive, puts negative; prior-close open interest"
@@ -1546,72 +1480,72 @@
     "delay": "prior-close open interest; snapshots at the run",
     "source_family_id": "alpaca-options",
     "spot": 634.31,
-    "dex_b": -90.7113,
-    "dex_balance": 1.11,
-    "vex_b": 0.9573,
-    "charm_b_per_day": -0.8885,
+    "dex_b": -91.5782,
+    "dex_balance": 1.09,
+    "vex_b": 0.9113,
+    "charm_b_per_day": -0.9002,
     "max_pain": 645.0,
     "max_pain_expiry": "2026-11-25",
     "key_gamma_strike": 650.0,
     "anchor_strike": 640.0,
     "key_delta_strike": 670.0,
-    "g_coord": 0.3563,
-    "iv30": 0.3431,
-    "iv60": 0.3129,
-    "slope_30_60": -0.0302,
-    "rr25": -0.1297,
-    "strangle15": 0.0183,
-    "butterfly25": 0.0027,
+    "g_coord": 0.3494,
+    "iv30": 0.3412,
+    "iv60": 0.3122,
+    "slope_30_60": -0.029,
+    "rr25": -0.1292,
+    "strangle15": 0.0176,
+    "butterfly25": 0.0021,
     "iv_rank": null,
     "iv_rank_n": 17,
     "atm_by_expiry": [
      {
       "days": 1,
-      "atm_iv": 0.3751
+      "atm_iv": 0.3707
      },
      {
-      "days": 2,
-      "atm_iv": 0.3663
-     },
-     {
-      "days": 5,
+      "days": 4,
       "atm_iv": 0.359
      },
      {
-      "days": 6,
+      "days": 5,
       "atm_iv": 0.3773
      },
      {
-      "days": 7,
+      "days": 6,
       "atm_iv": 0.3905
      },
      {
-      "days": 8,
+      "days": 7,
       "atm_iv": 0.394
      },
      {
-      "days": 9,
+      "days": 8,
       "atm_iv": 0.4026
      },
      {
-      "days": 12,
+      "days": 11,
       "atm_iv": 0.3736
      },
      {
-      "days": 16,
+      "days": 15,
       "atm_iv": 0.3813
      },
      {
-      "days": 23,
+      "days": 22,
       "atm_iv": 0.3628
      },
      {
-      "days": 29,
+      "days": 28,
       "atm_iv": 0.3449
      },
      {
-      "days": 36,
+      "days": 35,
       "atm_iv": 0.332
+     },
+     {
+      "days": 50,
+      "atm_iv": 0.3192
      }
     ],
     "label": "convention-signed: calls positive, puts negative; prior-close open interest"
@@ -1623,87 +1557,87 @@
     "delay": "prior-close open interest; snapshots at the run",
     "source_family_id": "alpaca-options",
     "spot": 268.85,
-    "dex_b": -22.7096,
+    "dex_b": -22.5846,
     "dex_balance": 1.28,
-    "vex_b": 0.4372,
-    "charm_b_per_day": 0.1252,
+    "vex_b": 0.4239,
+    "charm_b_per_day": 0.1233,
     "max_pain": 269.0,
     "max_pain_expiry": "2026-11-25",
     "key_gamma_strike": 270.0,
     "anchor_strike": 270.0,
     "key_delta_strike": 290.0,
-    "g_coord": 0.2706,
-    "iv30": 0.2407,
-    "iv60": 0.2376,
-    "slope_30_60": -0.0031,
-    "rr25": -0.0945,
-    "strangle15": 0.0152,
-    "butterfly25": 0.0032,
+    "g_coord": 0.2678,
+    "iv30": 0.2403,
+    "iv60": 0.2375,
+    "slope_30_60": -0.0028,
+    "rr25": -0.0934,
+    "strangle15": 0.0147,
+    "butterfly25": 0.0031,
     "iv_rank": null,
     "iv_rank_n": 17,
     "atm_by_expiry": [
      {
       "days": 1,
-      "atm_iv": 0.2036
+      "atm_iv": 0.2035
      },
      {
-      "days": 2,
-      "atm_iv": 0.2065
-     },
-     {
-      "days": 5,
+      "days": 4,
       "atm_iv": 0.2045
      },
      {
-      "days": 6,
+      "days": 5,
       "atm_iv": 0.2183
      },
      {
-      "days": 7,
+      "days": 6,
       "atm_iv": 0.2261
      },
      {
-      "days": 8,
+      "days": 7,
       "atm_iv": 0.2375
      },
      {
-      "days": 9,
+      "days": 8,
       "atm_iv": 0.2451
      },
      {
-      "days": 12,
+      "days": 11,
       "atm_iv": 0.2322
      },
      {
-      "days": 16,
+      "days": 15,
       "atm_iv": 0.2556
      },
      {
-      "days": 23,
+      "days": 22,
       "atm_iv": 0.2527
      },
      {
-      "days": 29,
+      "days": 28,
       "atm_iv": 0.2411
      },
      {
-      "days": 36,
+      "days": 35,
       "atm_iv": 0.2385
+     },
+     {
+      "days": 50,
+      "atm_iv": 0.2382
      }
     ],
     "label": "convention-signed: calls positive, puts negative; prior-close open interest"
    }
   },
-  "inputs_hash": "a0a5e78d53852752fb3f3cd2042c9c35036e60dd402c728ab0f4f9d257d7e94c"
+  "inputs_hash": "7421960c537345d15d1ada0614d67da9a1b72c712cbd0e5fb0c979fa2e7eb3f3"
  },
  "lanes": {
-  "for_session": "2026-11-25",
-  "as_of": "2026-11-25",
-  "built_at": "2026-11-25T17:22:29-05:00",
+  "for_session": "2026-11-26",
+  "as_of": "2026-11-26",
+  "built_at": "2026-11-26T18:52:40-05:00",
   "lanes": {
    "chain_archive": {
     "status": "ok",
-    "as_of": "2026-11-25",
+    "as_of": "2026-11-26",
     "source": "the desk's own Map reads",
     "delay": "one file a session; kept 400 sessions",
     "source_family_id": "alpaca-options",
@@ -1714,7 +1648,7 @@
    },
    "short_volume": {
     "status": "ok",
-    "as_of": "2026-11-25",
+    "as_of": "2026-11-26",
     "source": "FINRA FNQC daily short-sale volume files, kept per name",
     "delay": "a day's file posts after that day's close; the history is read for later sessions only",
     "source_family_id": "finra-fnqc",
@@ -1724,14 +1658,14 @@
    },
    "sec_facts": {
     "status": "ok",
-    "as_of": "2026-11-25",
+    "as_of": "2026-11-26",
     "source": "SEC EDGAR companyfacts (XBRL), point in time by filing date",
     "delay": "a fact is visible from the day its filing was accepted",
     "source_family_id": "sec-edgar",
     "names": 83
    }
   },
-  "inputs_hash": "9b9ba705819ac0af41607e1d97eea3732aa0412a85b842d03f61e4a92d5a8960"
+  "inputs_hash": "d513438f3eb4506b97ae784d16b3e638581c088ffd3c0ab43b5359a8efb25bf7"
  },
  "extras": {
   "ainvest": {
@@ -1924,7 +1858,7 @@
    "market_context": {
     "marketRegime": 4.2,
     "marketBreadth": 57.0,
-    "indexAccDist": 16.6,
+    "indexAccDist": 16.5,
     "breakoutFollowThrough": 77.8,
     "riskAppetite": 0.0,
     "sectorRotation": 70.9,
@@ -2010,7 +1944,7 @@
     "symbol": "BDX",
     "sector": "Health Care",
     "close": 221.24,
-    "score": 70.6,
+    "score": 70.7,
     "confirming": 5,
     "triggers": [],
     "trigger_up": 221.12,
@@ -2023,7 +1957,7 @@
     "symbol": "TGTX",
     "sector": "Health Care",
     "close": 68.37,
-    "score": 70.6,
+    "score": 70.7,
     "confirming": 5,
     "triggers": [
      "holding retest"
@@ -2038,7 +1972,7 @@
     "symbol": "AHR",
     "sector": "Real Estate",
     "close": 60.24,
-    "score": 70.2,
+    "score": 70.3,
     "confirming": 5,
     "triggers": [
      "prior-day-high break",
@@ -2054,7 +1988,7 @@
     "symbol": "BLFS",
     "sector": "Health Care",
     "close": 38.61,
-    "score": 70.2,
+    "score": 70.3,
     "confirming": 5,
     "triggers": [
      "prior-day-high break"
@@ -2142,18 +2076,18 @@
     "stage": 2
    },
    {
-    "symbol": "FBIN",
+    "symbol": "VLTO",
     "sector": "Industrials",
-    "close": 49.84,
-    "score": 68.9,
+    "close": 120.19,
+    "score": 69.0,
     "confirming": 5,
     "triggers": [
      "prior-day-high break"
     ],
-    "trigger_up": 48.71,
-    "trigger_down": 47.81,
-    "support": 49.82,
-    "resistance": 49.97,
+    "trigger_up": 119.64,
+    "trigger_down": 118.44,
+    "support": 116.03,
+    "resistance": 120.35,
     "stage": 2
    }
   ]
