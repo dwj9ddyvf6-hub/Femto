@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-01T22:25:32.730657+00:00",
- "as_of_session": "2026-12-01",
+ "generated_at_utc": "2026-12-02T22:21:28.379664+00:00",
+ "as_of_session": "2026-12-02",
  "clocks": {
   "event_time": {
    "value": null,
    "missing_reason": "the feed aggregates a session's cards; its event time is the session date in as_of_session, not a recorded instant"
   },
   "publication_time": {
-   "value": "2026-12-01T22:25:32.730657+00:00",
+   "value": "2026-12-02T22:21:28.379664+00:00",
    "missing_reason": null
   },
   "first_available_time": {
@@ -15,7 +15,7 @@
    "missing_reason": "first availability is modelled per lane (SEC filing acceptance, SqueezeMetrics VISIBLE_AT), not at the aggregate feed level"
   },
   "ingestion_time": {
-   "value": "2026-12-01T22:25:32.730657+00:00",
+   "value": "2026-12-02T22:21:28.379664+00:00",
    "missing_reason": null
   },
   "decision_as_of": {
@@ -25,31 +25,31 @@
  },
  "source_artifacts": {
   "map_card.json": {
-   "sha256": "6ae28bcdb2948f81c848948822cc2914ce114d3b5337ec54d17f475cd72c1c0d",
+   "sha256": "0d3aaa9cd3fa36183a235b0922b7d2122b7cef8d02815554a3cae92373b678db",
    "missing_reason": null
   },
   "tape_card.json": {
-   "sha256": "08e2b86954393e75ccd77b717c66bf26ca364c18bffe1193aa56c84c85d1ab53",
+   "sha256": "6d8ea57dbd296b0d2c4a41b944c02641a9c872441eac9c27ec13a474fc7e7205",
    "missing_reason": null
   },
   "board_card.json": {
-   "sha256": "0ce2335047080df7b5f30fd135094d08f3a46a90820aea945a4e6f037b13d3aa",
+   "sha256": "dbbedd5e78777e9b88db848311490684f9f531de20ea1a0302740eb90e9cd86a",
    "missing_reason": null
   },
   "scorecard.json": {
-   "sha256": "75e74c1a33bc2d39f1efe2430643033708eeec713e539b8ad7103945959aede1",
+   "sha256": "bf83ed04e73bff7f8d111a8c65d5e466b6a19ecf2359a2273fd56e1de8168da7",
    "missing_reason": null
   },
   "studies_card.json": {
-   "sha256": "d81f7548e03078e51675240587208f7d4f43a78efdcd3a5be91ac58664b7ff95",
+   "sha256": "012868de2d341f4a1d99aea065b029d1c77950060293693cade58f4d075fe16d",
    "missing_reason": null
   },
   "ext_card.json": {
-   "sha256": "7fa90fb5e32e1938f2e48cba6086059acaaca5428f441dfaad692877cda19366",
+   "sha256": "8e2cd976e878beccfcc42a45fe8d66cc10212c272d24cb20607f1d5b05e99ca9",
    "missing_reason": null
   },
   "board_full.json": {
-   "sha256": "7d52f85a31e1bd6e8e2595f55d3357d181da23de8637161b2ae78dbea90d8722",
+   "sha256": "9bb2397faf3d3499a7b42d8275c794d0f2ae366c2c37785b4c0a5b6777394a61",
    "missing_reason": null
   }
  },
@@ -60,25 +60,25 @@
  "map": [
   {
    "symbol": "SPY",
-   "spot": 732.95,
-   "net_gex_b": 0.43,
+   "spot": 738.11,
+   "net_gex_b": -0.4,
    "call_wall": 750.0,
    "put_wall": 700.0,
-   "flip": 736.8,
-   "dix": 0.487,
-   "dix_date": "2026-11-30",
+   "flip": 739.2,
+   "dix": 0.534,
+   "dix_date": "2026-12-02",
    "dix_index": {
     "construction": "constituent-weighted DIX (vendor definition A104: dollar-weighted average of constituent dark-pool short-sale ratios)",
     "not_the_same_as": "per-ETF DIX ratio (the ETF's own FNQC short/total ratio) \u2014 a different construction; the two are never substituted for each other",
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "state": "graded",
-    "value": 0.4784064926944071,
-    "constituents_used": 500,
+    "value": 0.44563153802233774,
+    "constituents_used": 498,
     "constituents_total": 503,
-    "coverage": 0.9940357852882704,
+    "coverage": 0.9900596421471173,
     "weight_source": "session dollar volume (close x volume, Alpaca SIP) \u2014 OURS declared weight"
    },
-   "coverage": "6114/8426",
+   "coverage": "6938/8531",
    "venue": null,
    "venue_reason": "the morgue's sources (Alpaca chain/OI reads and the FINRA FNQC file) do not record an execution venue per observation, so no venue is claimed",
    "units": {
@@ -101,7 +101,7 @@
      "missing_reason": "the row's event time is its session (dix_date / as_of_session), a date, not a recorded instant"
     },
     "publication_time": {
-     "value": "2026-12-01T22:25:32.730657+00:00",
+     "value": "2026-12-02T22:21:28.379664+00:00",
      "missing_reason": null
     },
     "first_available_time": {
@@ -109,7 +109,7 @@
      "missing_reason": "first availability is modelled per lane (SEC filing acceptance, SqueezeMetrics VISIBLE_AT), not at the aggregate feed level"
     },
     "ingestion_time": {
-     "value": "2026-12-01T22:25:32.730657+00:00",
+     "value": "2026-12-02T22:21:28.379664+00:00",
      "missing_reason": null
     },
     "decision_as_of": {
@@ -120,15 +120,15 @@
   },
   {
    "symbol": "QQQ",
-   "spot": 657.96,
-   "net_gex_b": 0.83,
+   "spot": 664.68,
+   "net_gex_b": -0.29,
    "call_wall": 680.0,
    "put_wall": 650.0,
-   "flip": 661.0,
-   "dix": 0.395,
-   "dix_date": "2026-11-30",
+   "flip": 666.4,
+   "dix": 0.43,
+   "dix_date": "2026-12-02",
    "dix_index": null,
-   "coverage": "5857/7649",
+   "coverage": "6522/7613",
    "venue": null,
    "venue_reason": "the morgue's sources (Alpaca chain/OI reads and the FINRA FNQC file) do not record an execution venue per observation, so no venue is claimed",
    "units": {
@@ -151,7 +151,7 @@
      "missing_reason": "the row's event time is its session (dix_date / as_of_session), a date, not a recorded instant"
     },
     "publication_time": {
-     "value": "2026-12-01T22:25:32.730657+00:00",
+     "value": "2026-12-02T22:21:28.379664+00:00",
      "missing_reason": null
     },
     "first_available_time": {
@@ -159,7 +159,7 @@
      "missing_reason": "first availability is modelled per lane (SEC filing acceptance, SqueezeMetrics VISIBLE_AT), not at the aggregate feed level"
     },
     "ingestion_time": {
-     "value": "2026-12-01T22:25:32.730657+00:00",
+     "value": "2026-12-02T22:21:28.379664+00:00",
      "missing_reason": null
     },
     "decision_as_of": {
@@ -170,15 +170,15 @@
   },
   {
    "symbol": "IWM",
-   "spot": 273.55,
-   "net_gex_b": -1.54,
+   "spot": 276.64,
+   "net_gex_b": -1.58,
    "call_wall": 280.0,
    "put_wall": 275.0,
-   "flip": 287.6,
-   "dix": 0.609,
-   "dix_date": "2026-11-30",
+   "flip": 286.1,
+   "dix": 0.686,
+   "dix_date": "2026-12-02",
    "dix_index": null,
-   "coverage": "2162/3038",
+   "coverage": "2441/3071",
    "venue": null,
    "venue_reason": "the morgue's sources (Alpaca chain/OI reads and the FINRA FNQC file) do not record an execution venue per observation, so no venue is claimed",
    "units": {
@@ -201,7 +201,7 @@
      "missing_reason": "the row's event time is its session (dix_date / as_of_session), a date, not a recorded instant"
     },
     "publication_time": {
-     "value": "2026-12-01T22:25:32.730657+00:00",
+     "value": "2026-12-02T22:21:28.379664+00:00",
      "missing_reason": null
     },
     "first_available_time": {
@@ -209,7 +209,7 @@
      "missing_reason": "first availability is modelled per lane (SEC filing acceptance, SqueezeMetrics VISIBLE_AT), not at the aggregate feed level"
     },
     "ingestion_time": {
-     "value": "2026-12-01T22:25:32.730657+00:00",
+     "value": "2026-12-02T22:21:28.379664+00:00",
      "missing_reason": null
     },
     "decision_as_of": {
@@ -222,31 +222,31 @@
  "tape": [
   {
    "symbol": "SPY",
-   "prints": 537957,
-   "total_premium_m": 985.1,
-   "net_premium_m": -363.7,
+   "prints": 475890,
+   "total_premium_m": 674.9,
+   "net_premium_m": 228.4,
    "golden_sweeps": 0,
-   "high_heat": 541,
-   "mean_heat": 4.13,
+   "high_heat": 419,
+   "mean_heat": 3.94,
    "top_alerts": [
     {
-     "contract": "SPY261231P00650000",
-     "premium": 9525000.0,
-     "heat": 19.0,
-     "sentiment": "bearish",
-     "golden": false
-    },
-    {
-     "contract": "SPY261231P00550000",
-     "premium": 2475000.0,
-     "heat": 22.0,
+     "contract": "SPY261231C00775000",
+     "premium": 3517356.0,
+     "heat": 16.5,
      "sentiment": "bullish",
      "golden": false
     },
     {
-     "contract": "SPY261211C00550000",
-     "premium": 1880010.0,
-     "heat": 15.0,
+     "contract": "SPY261231C00775000",
+     "premium": 3433338.0,
+     "heat": 16.5,
+     "sentiment": "bullish",
+     "golden": false
+    },
+    {
+     "contract": "SPY270115P00550000",
+     "premium": 954513.0,
+     "heat": 22.0,
      "sentiment": "bearish",
      "golden": false
     }
@@ -254,63 +254,63 @@
   },
   {
    "symbol": "QQQ",
-   "prints": 518450,
-   "total_premium_m": 1171.2,
-   "net_premium_m": -407.7,
-   "golden_sweeps": 1,
-   "high_heat": 789,
-   "mean_heat": 4.47,
+   "prints": 451041,
+   "total_premium_m": 946.0,
+   "net_premium_m": 254.6,
+   "golden_sweeps": 0,
+   "high_heat": 535,
+   "mean_heat": 4.14,
    "top_alerts": [
     {
-     "contract": "QQQ261231C00715000",
-     "premium": 14259180.0,
-     "heat": 19.5,
-     "sentiment": "bearish",
-     "golden": true
-    },
-    {
-     "contract": "QQQ261204P00700000",
-     "premium": 5950000.0,
-     "heat": 15.0,
+     "contract": "QQQ270115P00630000",
+     "premium": 9342300.0,
+     "heat": 15.5,
      "sentiment": "bullish",
      "golden": false
     },
     {
-     "contract": "QQQ261218P00650000",
-     "premium": 5895000.0,
+     "contract": "QQQ270115C00700000",
+     "premium": 8474950.0,
      "heat": 15.5,
-     "sentiment": "bearish",
+     "sentiment": "bullish",
+     "golden": false
+    },
+    {
+     "contract": "QQQ261218C00690000",
+     "premium": 4620000.0,
+     "heat": 16.5,
+     "sentiment": "bullish",
      "golden": false
     }
    ]
   },
   {
    "symbol": "IWM",
-   "prints": 148264,
-   "total_premium_m": 120.9,
-   "net_premium_m": 12.9,
+   "prints": 148270,
+   "total_premium_m": 119.0,
+   "net_premium_m": 4.5,
    "golden_sweeps": 0,
-   "high_heat": 80,
-   "mean_heat": 3.93,
+   "high_heat": 66,
+   "mean_heat": 3.86,
    "top_alerts": [
     {
-     "contract": "IWM261218P00262000",
-     "premium": 3741689.0,
+     "contract": "IWM261218P00270000",
+     "premium": 9260904.0,
      "heat": 16.5,
      "sentiment": "bearish",
      "golden": false
     },
     {
-     "contract": "IWM261218P00260000",
-     "premium": 3066497.0,
-     "heat": 16.5,
+     "contract": "IWM261218P00264000",
+     "premium": 3136000.0,
+     "heat": 17.5,
      "sentiment": "bullish",
      "golden": false
     },
     {
-     "contract": "IWM261218P00260000",
-     "premium": 997668.0,
-     "heat": 15.5,
+     "contract": "IWM261218P00263000",
+     "premium": 2828000.0,
+     "heat": 16.5,
      "sentiment": "bullish",
      "golden": false
     }
@@ -320,34 +320,34 @@
  "scorecard": {
   "board": {
    "published": {
-    "n_logged": 884,
+    "n_logged": 909,
     "horizons": {
-     "1d": "50% positive, average -0.17%, median +0.03% (n=725)",
-     "5d": "43% positive, average -1.09%, median -0.58% (n=622)",
-     "21d": "28% positive, average -6.87%, median -6.66% (n=96)"
+     "1d": "50% positive, average -0.15%, median +0.03% (n=746)",
+     "5d": "45% positive, average -0.96%, median -0.51% (n=645)",
+     "21d": "30% positive, average -5.90%, median -4.08% (n=118)"
     }
    },
    "qualified": {
-    "n_logged": 487,
+    "n_logged": 496,
     "horizons": {
-     "1d": "50% positive, average -0.05%, median +0.10% (n=435)",
-     "5d": "45% positive, average -0.89%, median -0.59% (n=366)",
-     "21d": "25% positive, average -7.44%, median -6.00% (n=53)"
+     "1d": "51% positive, average -0.03%, median +0.10% (n=447)",
+     "5d": "47% positive, average -0.75%, median -0.52% (n=380)",
+     "21d": "27% positive, average -6.16%, median -4.01% (n=66)"
     }
    }
   },
   "map": {
    "state": "graded",
-   "cards_graded": 78,
-   "call_wall_held_pct": 88,
-   "put_wall_held_pct": 55,
-   "flip_respected_pct": 99
+   "cards_graded": 81,
+   "call_wall_held_pct": 89,
+   "put_wall_held_pct": 56,
+   "flip_respected_pct": 96
   },
   "counters": {
-   "units_published": 3215,
-   "board_rows_logged": 884,
+   "units_published": 3315,
+   "board_rows_logged": 909,
    "map_cards_of_record": 81,
-   "units_graded": 803
+   "units_graded": 827
   }
  },
  "studies": {
@@ -387,14 +387,14 @@
       "frequency": 0.3055555555555556
      },
      "Thu": {
-      "n": 36,
-      "fills": 18,
-      "frequency": 0.5
+      "n": 33,
+      "fills": 17,
+      "frequency": 0.5151515151515151
      },
      "Tue": {
-      "n": 36,
-      "fills": 20,
-      "frequency": 0.5555555555555556
+      "n": 39,
+      "fills": 21,
+      "frequency": 0.5384615384615384
      },
      "Wed": {
       "n": 36,
@@ -409,11 +409,11 @@
     "state": "graded",
     "n": 183,
     "window_min": 5,
-    "break_one_side": 64,
-    "break_both": 119,
+    "break_one_side": 63,
+    "break_both": 120,
     "no_break": 0,
-    "break_one_side_rate": 0.34972677595628415,
-    "break_both_rate": 0.6502732240437158,
+    "break_one_side_rate": 0.3442622950819672,
+    "break_both_rate": 0.6557377049180327,
     "no_break_rate": 0.0,
     "extension_rates": {
      "0.5": 0.9781420765027322,
@@ -426,16 +426,16 @@
     "state": "graded",
     "n": 183,
     "window_min": 15,
-    "break_one_side": 88,
-    "break_both": 95,
+    "break_one_side": 87,
+    "break_both": 96,
     "no_break": 0,
-    "break_one_side_rate": 0.4808743169398907,
-    "break_both_rate": 0.5191256830601093,
+    "break_one_side_rate": 0.47540983606557374,
+    "break_both_rate": 0.5245901639344263,
     "no_break_rate": 0.0,
     "extension_rates": {
      "0.5": 0.8961748633879781,
-     "1.0": 0.6721311475409836,
-     "1.5": 0.47540983606557374
+     "1.0": 0.6775956284153005,
+     "1.5": 0.4808743169398907
     },
     "extension_n": 183
    },
@@ -443,16 +443,16 @@
     "state": "graded",
     "n": 183,
     "window_min": 30,
-    "break_one_side": 115,
-    "break_both": 66,
+    "break_one_side": 114,
+    "break_both": 67,
     "no_break": 2,
-    "break_one_side_rate": 0.6284153005464481,
-    "break_both_rate": 0.36065573770491804,
+    "break_one_side_rate": 0.6229508196721312,
+    "break_both_rate": 0.366120218579235,
     "no_break_rate": 0.01092896174863388,
     "extension_rates": {
-     "0.5": 0.8121546961325967,
-     "1.0": 0.5027624309392266,
-     "1.5": 0.32044198895027626
+     "0.5": 0.8066298342541437,
+     "1.0": 0.4972375690607735,
+     "1.5": 0.3149171270718232
     },
     "extension_n": 181
    },
@@ -460,16 +460,16 @@
     "state": "graded",
     "n": 183,
     "window_min": 60,
-    "break_one_side": 140,
-    "break_both": 30,
+    "break_one_side": 141,
+    "break_both": 29,
     "no_break": 13,
-    "break_one_side_rate": 0.7650273224043715,
-    "break_both_rate": 0.16393442622950818,
+    "break_one_side_rate": 0.7704918032786885,
+    "break_both_rate": 0.15846994535519127,
     "no_break_rate": 0.07103825136612021,
     "extension_rates": {
      "0.5": 0.5941176470588235,
-     "1.0": 0.29411764705882354,
-     "1.5": 0.1588235294117647
+     "1.0": 0.2823529411764706,
+     "1.5": 0.15294117647058825
     },
     "extension_n": 170
    }
@@ -492,16 +492,16 @@
   "state_vectors": {
    "state": "insufficient_history",
    "p_nn": null,
-   "history_sessions_accrued": 22,
+   "history_sessions_accrued": 23,
    "reason": "P_NN needs >=126 accrued state sessions with matured outcomes; none are imputed",
    "latest": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "vector": [
-     -0.04852244,
-     0.01953112,
+     -0.02230536,
+     0.01933239,
      null,
-     0.49942762,
-     0.0138335
+     0.45465812,
+     0.01213266
     ]
    },
    "source": "SPY daily closes (Alpaca SIP), the FINRA daily off-exchange file via the short-volume store, the morgue chain archive, and the VIX daily close (Yahoo)"
@@ -509,7 +509,7 @@
  },
  "squeeze": {
   "state": "no_data",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "formula_version": "squeeze_v6",
   "lineage": {
    "method_ref": "Tapeboard Squeeze Score v6, published in full (squeeze.py)",
@@ -532,31 +532,79 @@
  "wall_validation": {
   "state": "graded",
   "cards_of_record": 81,
-  "cards_graded": 78,
+  "cards_graded": 81,
   "windows": {
    "20": {
     "state": "graded",
     "n": 20,
     "call_wall_held_rate": 0.9,
-    "put_wall_held_rate": 0.35,
+    "put_wall_held_rate": 0.45,
     "touched_and_held": 0,
     "touched_and_held_rate": 0.0,
-    "blown_through": 15,
-    "blown_through_rate": 0.75,
-    "flip_respected_rate": 0.95
+    "blown_through": 13,
+    "blown_through_rate": 0.65,
+    "flip_respected_rate": 0.9
    },
    "60": {
     "state": "graded",
     "n": 60,
     "call_wall_held_rate": 0.9166666666666666,
-    "put_wall_held_rate": 0.45,
-    "touched_and_held": 4,
-    "touched_and_held_rate": 0.06666666666666667,
-    "blown_through": 36,
-    "blown_through_rate": 0.6,
-    "flip_respected_rate": 0.9833333333333333
+    "put_wall_held_rate": 0.43333333333333335,
+    "touched_and_held": 3,
+    "touched_and_held_rate": 0.05,
+    "blown_through": 37,
+    "blown_through_rate": 0.6166666666666667,
+    "flip_respected_rate": 0.95
    },
    "all": {
+    "state": "graded",
+    "n": 81,
+    "call_wall_held_rate": 0.8888888888888888,
+    "put_wall_held_rate": 0.5555555555555556,
+    "touched_and_held": 6,
+    "touched_and_held_rate": 0.07407407407407407,
+    "blown_through": 43,
+    "blown_through_rate": 0.5308641975308642,
+    "flip_respected_rate": 0.9629629629629629
+   }
+  },
+  "by_underlying": {
+   "IWM": {
+    "state": "graded",
+    "n": 27,
+    "call_wall_held_rate": 0.8148148148148148,
+    "put_wall_held_rate": 0.6666666666666666,
+    "touched_and_held": 2,
+    "touched_and_held_rate": 0.07407407407407407,
+    "blown_through": 14,
+    "blown_through_rate": 0.5185185185185185,
+    "flip_respected_rate": 1.0
+   },
+   "QQQ": {
+    "state": "graded",
+    "n": 27,
+    "call_wall_held_rate": 0.9629629629629629,
+    "put_wall_held_rate": 0.37037037037037035,
+    "touched_and_held": 2,
+    "touched_and_held_rate": 0.07407407407407407,
+    "blown_through": 18,
+    "blown_through_rate": 0.6666666666666666,
+    "flip_respected_rate": 0.9259259259259259
+   },
+   "SPY": {
+    "state": "graded",
+    "n": 27,
+    "call_wall_held_rate": 0.8888888888888888,
+    "put_wall_held_rate": 0.6296296296296297,
+    "touched_and_held": 2,
+    "touched_and_held_rate": 0.07407407407407407,
+    "blown_through": 11,
+    "blown_through_rate": 0.4074074074074074,
+    "flip_respected_rate": 0.9629629629629629
+   }
+  },
+  "by_regime": {
+   "negative": {
     "state": "graded",
     "n": 78,
     "call_wall_held_rate": 0.8846153846153846,
@@ -565,73 +613,25 @@
     "touched_and_held_rate": 0.07692307692307693,
     "blown_through": 42,
     "blown_through_rate": 0.5384615384615384,
-    "flip_respected_rate": 0.9871794871794872
-   }
-  },
-  "by_underlying": {
-   "IWM": {
-    "state": "graded",
-    "n": 26,
-    "call_wall_held_rate": 0.8076923076923077,
-    "put_wall_held_rate": 0.6923076923076923,
-    "touched_and_held": 2,
-    "touched_and_held_rate": 0.07692307692307693,
-    "blown_through": 13,
-    "blown_through_rate": 0.5,
-    "flip_respected_rate": 1.0
-   },
-   "QQQ": {
-    "state": "graded",
-    "n": 26,
-    "call_wall_held_rate": 0.9615384615384616,
-    "put_wall_held_rate": 0.34615384615384615,
-    "touched_and_held": 2,
-    "touched_and_held_rate": 0.07692307692307693,
-    "blown_through": 18,
-    "blown_through_rate": 0.6923076923076923,
-    "flip_respected_rate": 0.9615384615384616
-   },
-   "SPY": {
-    "state": "graded",
-    "n": 26,
-    "call_wall_held_rate": 0.8846153846153846,
-    "put_wall_held_rate": 0.6153846153846154,
-    "touched_and_held": 2,
-    "touched_and_held_rate": 0.07692307692307693,
-    "blown_through": 11,
-    "blown_through_rate": 0.4230769230769231,
-    "flip_respected_rate": 1.0
-   }
-  },
-  "by_regime": {
-   "negative": {
-    "state": "graded",
-    "n": 77,
-    "call_wall_held_rate": 0.8831168831168831,
-    "put_wall_held_rate": 0.5584415584415584,
-    "touched_and_held": 6,
-    "touched_and_held_rate": 0.07792207792207792,
-    "blown_through": 41,
-    "blown_through_rate": 0.5324675324675324,
     "flip_respected_rate": 1.0
    },
    "positive": {
     "state": "graded",
-    "n": 1,
+    "n": 3,
     "call_wall_held_rate": 1.0,
-    "put_wall_held_rate": 0.0,
+    "put_wall_held_rate": 0.6666666666666666,
     "touched_and_held": 0,
     "touched_and_held_rate": 0.0,
     "blown_through": 1,
-    "blown_through_rate": 1.0,
+    "blown_through_rate": 0.3333333333333333,
     "flip_respected_rate": 0.0
    }
   }
  },
  "flow": {
-  "for_session": "2026-12-01",
-  "as_of": "2026-12-01",
-  "built_at": "2026-12-01T17:25:29-05:00",
+  "for_session": "2026-12-02",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T17:21:26-05:00",
   "labels": [
    "net drift: each five-minute bucket stands alone (net single-leg premium and volume by direction), never a running total",
    "repeat sweeps: the same contract swept three or more times inside ten minutes; the tier names are by the run's own span",
@@ -648,8 +648,8 @@
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
      "weight": "volume",
-     "net_gex_b": 44.3,
-     "oi_net_gex_b": -6.017,
+     "net_gex_b": 44.387,
+     "oi_net_gex_b": -6.067,
      "call_wall": 727.0,
      "put_wall": 726.0,
      "contracts_used": 3617,
@@ -662,8 +662,8 @@
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
      "weight": "volume",
-     "net_gex_b": 6.947,
-     "oi_net_gex_b": -2.696,
+     "net_gex_b": 7.002,
+     "oi_net_gex_b": -2.786,
      "call_wall": 650.0,
      "put_wall": 645.0,
      "contracts_used": 3219,
@@ -676,8 +676,8 @@
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
      "weight": "volume",
-     "net_gex_b": -0.48,
-     "oi_net_gex_b": -1.693,
+     "net_gex_b": -0.47,
+     "oi_net_gex_b": -1.729,
      "call_wall": 275.0,
      "put_wall": 273.0,
      "contracts_used": 1019,
@@ -1345,7 +1345,7 @@
    "net_drift": {
     "SPY": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1353,7 +1353,7 @@
     },
     "QQQ": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1361,7 +1361,7 @@
     },
     "IWM": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1371,7 +1371,7 @@
    "repeat_sweeps": {
     "SPY": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1379,7 +1379,7 @@
     },
     "QQQ": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1387,7 +1387,7 @@
     },
     "IWM": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1397,7 +1397,7 @@
    "flow_ratio": {
     "SPY": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1405,7 +1405,7 @@
     },
     "QQQ": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1413,7 +1413,7 @@
     },
     "IWM": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1423,7 +1423,7 @@
    "hiro": {
     "SPY": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1431,7 +1431,7 @@
     },
     "QQQ": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1439,7 +1439,7 @@
     },
     "IWM": {
      "status": "no_data",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "source": "Alpaca option trades and chain snapshots",
      "delay": "the session's prints to the run; open interest posts the next morning",
      "source_family_id": "alpaca-options",
@@ -1448,19 +1448,19 @@
    },
    "premium_ratio": {
     "status": "no_data",
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "source": "Alpaca option trades and chain snapshots",
     "delay": "the session's prints to the run; open interest posts the next morning",
     "source_family_id": "alpaca-options",
     "reason": "no board or watching names to read"
    }
   },
-  "inputs_hash": "6259ab1b1b7da78b3c88bbf36fb638f1084eccf36fdce2b1a171849d4228123c"
+  "inputs_hash": "f9d06f6f13617e6e903a27bdebf0145f9ebbb54d88103443eb115222be55e855"
  },
  "chain": {
-  "for_session": "2026-12-01",
-  "as_of": "2026-12-01",
-  "built_at": "2026-12-01T17:25:29-05:00",
+  "for_session": "2026-12-02",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T17:21:26-05:00",
   "cards": {
    "SPY": {
     "status": "ok",
@@ -1469,72 +1469,72 @@
     "delay": "prior-close open interest; snapshots at the run",
     "source_family_id": "alpaca-options",
     "spot": 726.8,
-    "dex_b": -43.231,
+    "dex_b": -42.9834,
     "dex_balance": 1.77,
-    "vex_b": 2.4661,
-    "charm_b_per_day": 0.7617,
+    "vex_b": 2.3932,
+    "charm_b_per_day": 0.805,
     "max_pain": 718.0,
     "max_pain_expiry": "2026-11-27",
     "key_gamma_strike": 730.0,
     "anchor_strike": 700.0,
     "key_delta_strike": 700.0,
-    "g_coord": 0.3963,
-    "iv30": 0.2001,
+    "g_coord": 0.3957,
+    "iv30": 0.2,
     "iv60": 0.1962,
-    "slope_30_60": -0.0039,
-    "rr25": -0.087,
-    "strangle15": 0.0106,
-    "butterfly25": 0.0024,
+    "slope_30_60": -0.0038,
+    "rr25": -0.0857,
+    "strangle15": 0.0103,
+    "butterfly25": 0.0023,
     "iv_rank": null,
     "iv_rank_n": 18,
     "atm_by_expiry": [
      {
       "days": 1,
-      "atm_iv": 0.1629
+      "atm_iv": 0.1732
      },
      {
       "days": 2,
-      "atm_iv": 0.2143
-     },
-     {
-      "days": 3,
       "atm_iv": 0.2223
      },
      {
-      "days": 6,
+      "days": 5,
       "atm_iv": 0.2043
      },
      {
-      "days": 7,
+      "days": 6,
       "atm_iv": 0.2073
      },
      {
-      "days": 10,
+      "days": 9,
       "atm_iv": 0.2216
      },
      {
-      "days": 17,
+      "days": 16,
       "atm_iv": 0.2127
      },
      {
-      "days": 23,
+      "days": 22,
       "atm_iv": 0.2067
      },
      {
-      "days": 30,
+      "days": 29,
       "atm_iv": 0.2001
      },
      {
-      "days": 45,
+      "days": 44,
       "atm_iv": 0.1986
      },
      {
-      "days": 59,
+      "days": 58,
       "atm_iv": 0.1962
      },
      {
-      "days": 80,
+      "days": 79,
       "atm_iv": 0.196
+     },
+     {
+      "days": 86,
+      "atm_iv": 0.1982
      }
     ],
     "label": "convention-signed: calls positive, puts negative; prior-close open interest"
@@ -1546,72 +1546,72 @@
     "delay": "prior-close open interest; snapshots at the run",
     "source_family_id": "alpaca-options",
     "spot": 648.31,
-    "dex_b": -42.5944,
-    "dex_balance": 1.7,
-    "vex_b": 1.3111,
-    "charm_b_per_day": 0.084,
+    "dex_b": -42.7687,
+    "dex_balance": 1.69,
+    "vex_b": 1.2707,
+    "charm_b_per_day": 0.1306,
     "max_pain": 640.0,
     "max_pain_expiry": "2026-11-27",
     "key_gamma_strike": 650.0,
     "anchor_strike": 640.0,
     "key_delta_strike": 670.0,
-    "g_coord": 0.4165,
-    "iv30": 0.2925,
-    "iv60": 0.2816,
-    "slope_30_60": -0.0109,
-    "rr25": -0.069,
-    "strangle15": 0.0117,
-    "butterfly25": 0.0003,
+    "g_coord": 0.4141,
+    "iv30": 0.2922,
+    "iv60": 0.2814,
+    "slope_30_60": -0.0107,
+    "rr25": -0.0668,
+    "strangle15": 0.0099,
+    "butterfly25": 0.001,
     "iv_rank": null,
     "iv_rank_n": 18,
     "atm_by_expiry": [
      {
       "days": 1,
-      "atm_iv": 0.2595
+      "atm_iv": 0.2721
      },
      {
       "days": 2,
-      "atm_iv": 0.3225
+      "atm_iv": 0.3334
      },
      {
-      "days": 3,
-      "atm_iv": 0.3334
+      "days": 5,
+      "atm_iv": 0.3078
      },
      {
       "days": 6,
       "atm_iv": 0.3078
      },
      {
-      "days": 7,
-      "atm_iv": 0.3078
-     },
-     {
-      "days": 10,
+      "days": 9,
       "atm_iv": 0.3231
      },
      {
-      "days": 17,
+      "days": 16,
       "atm_iv": 0.3094
      },
      {
-      "days": 23,
+      "days": 22,
       "atm_iv": 0.3009
      },
      {
-      "days": 30,
+      "days": 29,
       "atm_iv": 0.2925
      },
      {
-      "days": 45,
+      "days": 44,
       "atm_iv": 0.2874
      },
      {
-      "days": 59,
+      "days": 58,
       "atm_iv": 0.2817
      },
      {
-      "days": 80,
+      "days": 79,
       "atm_iv": 0.2789
+     },
+     {
+      "days": 86,
+      "atm_iv": 0.2829
      }
     ],
     "label": "convention-signed: calls positive, puts negative; prior-close open interest"
@@ -1623,87 +1623,83 @@
     "delay": "prior-close open interest; snapshots at the run",
     "source_family_id": "alpaca-options",
     "spot": 273.62,
-    "dex_b": -15.8901,
+    "dex_b": -15.7365,
     "dex_balance": 1.43,
-    "vex_b": 0.5313,
-    "charm_b_per_day": 0.1852,
+    "vex_b": 0.5185,
+    "charm_b_per_day": 0.1832,
     "max_pain": 290.0,
     "max_pain_expiry": "2026-11-27",
     "key_gamma_strike": 275.0,
-    "anchor_strike": 260.0,
+    "anchor_strike": 275.0,
     "key_delta_strike": 290.0,
-    "g_coord": 0.3294,
-    "iv30": 0.2207,
+    "g_coord": 0.3264,
+    "iv30": 0.2208,
     "iv60": 0.2213,
-    "slope_30_60": 0.0006,
-    "rr25": -0.0888,
-    "strangle15": 0.0126,
-    "butterfly25": 0.0026,
+    "slope_30_60": 0.0005,
+    "rr25": -0.0885,
+    "strangle15": 0.0123,
+    "butterfly25": 0.0024,
     "iv_rank": null,
     "iv_rank_n": 18,
     "atm_by_expiry": [
      {
       "days": 1,
-      "atm_iv": 0.2019
+      "atm_iv": 0.2037
      },
      {
       "days": 2,
-      "atm_iv": 0.2101
-     },
-     {
-      "days": 3,
       "atm_iv": 0.2177
      },
      {
-      "days": 6,
+      "days": 5,
       "atm_iv": 0.1848
      },
      {
-      "days": 7,
+      "days": 6,
       "atm_iv": 0.2018
      },
      {
-      "days": 10,
+      "days": 9,
       "atm_iv": 0.2319
      },
      {
-      "days": 17,
+      "days": 16,
       "atm_iv": 0.2326
      },
      {
-      "days": 23,
+      "days": 22,
       "atm_iv": 0.2262
      },
      {
-      "days": 30,
+      "days": 29,
       "atm_iv": 0.2207
      },
      {
-      "days": 45,
+      "days": 44,
       "atm_iv": 0.2218
      },
      {
-      "days": 80,
+      "days": 79,
       "atm_iv": 0.2206
      },
      {
-      "days": 108,
+      "days": 107,
       "atm_iv": 0.2235
      }
     ],
     "label": "convention-signed: calls positive, puts negative; prior-close open interest"
    }
   },
-  "inputs_hash": "2855702664afed9908d1cb71fa00e0d5f473a013e085bc77a57067a3ae4f1eae"
+  "inputs_hash": "8fe5f604f6d3713670c2bb92f5a2957e4807c3436ed0c46fbff7a588196ad4d4"
  },
  "lanes": {
-  "for_session": "2026-12-01",
-  "as_of": "2026-12-01",
-  "built_at": "2026-12-01T17:25:29-05:00",
+  "for_session": "2026-12-02",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T17:21:26-05:00",
   "lanes": {
    "chain_archive": {
     "status": "ok",
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "source": "the desk's own Map reads",
     "delay": "one file a session; kept 400 sessions",
     "source_family_id": "alpaca-options",
@@ -1714,24 +1710,24 @@
    },
    "short_volume": {
     "status": "ok",
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "source": "FINRA FNQC daily short-sale volume files, kept per name",
     "delay": "a day's file posts after that day's close; the history is read for later sessions only",
     "source_family_id": "finra-fnqc",
-    "days": 796,
+    "days": 797,
     "first_date": "2023-09-29",
-    "last_date": "2026-12-01"
+    "last_date": "2026-12-02"
    },
    "sec_facts": {
     "status": "ok",
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "source": "SEC EDGAR companyfacts (XBRL), point in time by filing date",
     "delay": "a fact is visible from the day its filing was accepted",
     "source_family_id": "sec-edgar",
     "names": 118
    }
   },
-  "inputs_hash": "2cd264e0b728b809326c18692c064c7e90637e05a6cc710a797ede3cc273bb41"
+  "inputs_hash": "feec7eafcd3462337f283e38d176fc696d950b9ab71c7fa69e7eea87d8e00b9c"
  },
  "extras": {
   "ainvest": {
@@ -1920,235 +1916,237 @@
    "universe": 1838,
    "scored": 1833,
    "insufficient_data": 5,
-   "qualified": 24,
+   "qualified": 27,
    "market_context": {
-    "marketRegime": 43.6,
-    "marketBreadth": 50.8,
-    "indexAccDist": 10.1,
-    "breakoutFollowThrough": 46.4,
-    "riskAppetite": 37.3,
-    "sectorRotation": 94.5,
+    "marketRegime": 43.7,
+    "marketBreadth": 51.4,
+    "indexAccDist": 16.2,
+    "breakoutFollowThrough": 50.6,
+    "riskAppetite": 2.4,
+    "sectorRotation": 87.3,
     "macroEventRisk": null,
     "indexConfirmation": 0.0
    }
   },
   "qualified": [
    {
-    "symbol": "SN",
+    "symbol": "WWW",
     "sector": "Consumer Discretionary",
-    "close": 240.42,
-    "score": 74.7,
+    "close": 25.51,
+    "score": 72.1,
     "confirming": 5,
-    "triggers": [
-     "prior-day-high break",
-     "resistance break (20-session)"
-    ],
-    "trigger_up": 237.83,
-    "trigger_down": 233.57,
-    "support": 219.52,
-    "resistance": null,
+    "triggers": [],
+    "trigger_up": 26.54,
+    "trigger_down": 26.06,
+    "support": 24.9,
+    "resistance": 25.99,
+    "stage": 2
+   },
+   {
+    "symbol": "G",
+    "sector": "Industrials",
+    "close": 45.46,
+    "score": 71.7,
+    "confirming": 6,
+    "triggers": [],
+    "trigger_up": 45.12,
+    "trigger_down": 44.5,
+    "support": 45.45,
+    "resistance": 45.65,
     "stage": 2
    },
    {
     "symbol": "VCEL",
     "sector": "Health Care",
-    "close": 60.51,
-    "score": 73.4,
-    "confirming": 6,
-    "triggers": [],
-    "trigger_up": 61.55,
-    "trigger_down": 60.55,
+    "close": 61.9,
+    "score": 71.3,
+    "confirming": 5,
+    "triggers": [
+     "prior-day-high break"
+    ],
+    "trigger_up": 61.01,
+    "trigger_down": 60.01,
     "support": 57.33,
     "resistance": null,
     "stage": 2
    },
    {
-    "symbol": "ASO",
-    "sector": "Consumer Discretionary",
-    "close": 69.04,
-    "score": 71.5,
-    "confirming": 5,
-    "triggers": [],
-    "trigger_up": 70.47,
-    "trigger_down": 69.21,
-    "support": 68.74,
-    "resistance": 71.29,
-    "stage": 2
-   },
-   {
     "symbol": "ROIV",
     "sector": "Health Care",
-    "close": 45.19,
-    "score": 70.5,
+    "close": 46.67,
+    "score": 70.1,
     "confirming": 5,
     "triggers": [
      "prior-day-high break",
      "resistance break (20-session)"
     ],
-    "trigger_up": 44.94,
-    "trigger_down": 44.2,
+    "trigger_up": 45.56,
+    "trigger_down": 44.82,
     "support": 39.16,
     "resistance": null,
     "stage": 2
    },
    {
-    "symbol": "WWW",
+    "symbol": "WEN",
     "sector": "Consumer Discretionary",
-    "close": 26.3,
-    "score": 70.5,
+    "close": 9.44,
+    "score": 69.0,
     "confirming": 5,
-    "triggers": [],
-    "trigger_up": 26.27,
-    "trigger_down": 25.79,
-    "support": 25.63,
-    "resistance": 26.39,
-    "stage": 2
-   },
-   {
-    "symbol": "ENR",
-    "sector": "Consumer Staples",
-    "close": 27.78,
-    "score": 70.4,
-    "confirming": 5,
-    "triggers": [],
-    "trigger_up": 28.45,
-    "trigger_down": 27.89,
-    "support": 27.33,
-    "resistance": 28.99,
-    "stage": 2
-   },
-   {
-    "symbol": "PGNY",
-    "sector": "Health Care",
-    "close": 35.52,
-    "score": 70.2,
-    "confirming": 5,
-    "triggers": [],
-    "trigger_up": 36.95,
-    "trigger_down": 36.45,
-    "support": 34.94,
-    "resistance": 36.85,
-    "stage": 2
-   },
-   {
-    "symbol": "VSTS",
-    "sector": "Industrials",
-    "close": 15.78,
-    "score": 69.9,
-    "confirming": 6,
     "triggers": [
      "prior-day-high break",
      "resistance break (20-session)"
     ],
-    "trigger_up": 14.76,
-    "trigger_down": 14.46,
-    "support": 15.41,
-    "resistance": 16.9,
+    "trigger_up": 9.27,
+    "trigger_down": 9.11,
+    "support": 9.01,
+    "resistance": 9.45,
+    "stage": 2
+   },
+   {
+    "symbol": "NWL",
+    "sector": "Consumer Discretionary",
+    "close": 6.9,
+    "score": 68.6,
+    "confirming": 5,
+    "triggers": [
+     "prior-day-high break",
+     "resistance break (20-session)"
+    ],
+    "trigger_up": 5.94,
+    "trigger_down": 5.78,
+    "support": 5.79,
+    "resistance": 7.13,
+    "stage": 2
+   },
+   {
+    "symbol": "ASO",
+    "sector": "Consumer Discretionary",
+    "close": 68.23,
+    "score": 68.4,
+    "confirming": 5,
+    "triggers": [],
+    "trigger_up": 69.66,
+    "trigger_down": 68.42,
+    "support": 66.96,
+    "resistance": 71.29,
     "stage": 2
    },
    {
     "symbol": "XNCR",
     "sector": "Health Care",
-    "close": 41.16,
-    "score": 69.7,
+    "close": 42.88,
+    "score": 68.2,
     "confirming": 5,
     "triggers": [
      "prior-day-high break",
      "resistance break (20-session)"
     ],
-    "trigger_up": 40.46,
-    "trigger_down": 39.5,
+    "trigger_up": 41.64,
+    "trigger_down": 40.68,
     "support": 33.12,
-    "resistance": null,
-    "stage": 2
-   },
-   {
-    "symbol": "APLE",
-    "sector": "Real Estate",
-    "close": 19.92,
-    "score": 69.6,
-    "confirming": 5,
-    "triggers": [
-     "prior-day-high break"
-    ],
-    "trigger_up": 19.72,
-    "trigger_down": 19.5,
-    "support": 19.09,
-    "resistance": 20.25,
-    "stage": 2
-   },
-   {
-    "symbol": "DIS",
-    "sector": "Communication Services",
-    "close": 130.98,
-    "score": 69.3,
-    "confirming": 5,
-    "triggers": [
-     "prior-day-high break",
-     "resistance break (20-session)"
-    ],
-    "trigger_up": 129.32,
-    "trigger_down": 127.86,
-    "support": 118.88,
     "resistance": null,
     "stage": 2
    },
    {
     "symbol": "TNL",
     "sector": "Consumer Discretionary",
-    "close": 85.72,
-    "score": 68.5,
+    "close": 83.43,
+    "score": 68.1,
     "confirming": 5,
-    "triggers": [
-     "prior-day-high break",
-     "resistance break (20-session)"
-    ],
-    "trigger_up": 84.38,
-    "trigger_down": 83.28,
+    "triggers": [],
+    "trigger_up": 86.29,
+    "trigger_down": 85.15,
     "support": 77.5,
     "resistance": null,
     "stage": 2
    },
    {
-    "symbol": "CMG",
-    "sector": "Consumer Discretionary",
-    "close": 38.34,
-    "score": 67.9,
+    "symbol": "VSTS",
+    "sector": "Industrials",
+    "close": 16.32,
+    "score": 68.0,
     "confirming": 5,
     "triggers": [
      "prior-day-high break",
      "resistance break (20-session)"
     ],
-    "trigger_up": 37.49,
-    "trigger_down": 36.95,
-    "support": 38.3,
-    "resistance": 38.92,
+    "trigger_up": 15.93,
+    "trigger_down": 15.63,
+    "support": 15.41,
+    "resistance": 16.9,
+    "stage": 2
+   },
+   {
+    "symbol": "ADMA",
+    "sector": "Health Care",
+    "close": 13.32,
+    "score": 67.8,
+    "confirming": 5,
+    "triggers": [],
+    "trigger_up": 13.25,
+    "trigger_down": 12.95,
+    "support": 13.1,
+    "resistance": 13.77,
+    "stage": 2
+   },
+   {
+    "symbol": "AMRX",
+    "sector": "Health Care",
+    "close": 23.18,
+    "score": 67.8,
+    "confirming": 5,
+    "triggers": [
+     "prior-day-high break",
+     "resistance break (20-session)"
+    ],
+    "trigger_up": 21.95,
+    "trigger_down": 21.57,
+    "support": 20.98,
+    "resistance": null,
+    "stage": 2
+   },
+   {
+    "symbol": "REYN",
+    "sector": "Consumer Staples",
+    "close": 25.55,
+    "score": 67.5,
+    "confirming": 5,
+    "triggers": [
+     "prior-day-high break"
+    ],
+    "trigger_up": 25.33,
+    "trigger_down": 24.99,
+    "support": 25.31,
+    "resistance": 26,
     "stage": 2
    },
    {
     "symbol": "DRI",
     "sector": "Consumer Discretionary",
-    "close": 243.26,
-    "score": 67.9,
+    "close": 244.79,
+    "score": 67.3,
     "confirming": 5,
-    "triggers": [],
-    "trigger_up": 245.68,
-    "trigger_down": 242.84,
+    "triggers": [
+     "prior-day-high break",
+     "resistance break (20-session)"
+    ],
+    "trigger_up": 244.65,
+    "trigger_down": 241.87,
     "support": 225.01,
     "resistance": null,
     "stage": 2
    },
    {
-    "symbol": "EPAM",
-    "sector": "Information Technology",
-    "close": 163.07,
+    "symbol": "GME",
+    "sector": "Consumer Discretionary",
+    "close": 25.69,
     "score": 67.0,
     "confirming": 5,
     "triggers": [],
-    "trigger_up": 165.57,
-    "trigger_down": 162.55,
-    "support": 162.88,
-    "resistance": 164,
+    "trigger_up": 25.84,
+    "trigger_down": 25.38,
+    "support": 25.66,
+    "resistance": 25.77,
     "stage": 2
    }
   ]
